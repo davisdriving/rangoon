@@ -6493,7 +6493,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 217.17) (xy 370.84 219.71)
+			(xy 369.57 217.17) (xy 369.57 219.71)
 		)
 		(stroke
 			(width 0)
@@ -6533,7 +6533,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 227.33) (xy 370.84 232.41)
+			(xy 369.57 227.33) (xy 369.57 232.41)
 		)
 		(stroke
 			(width 0)
@@ -6943,7 +6943,7 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 227.33) (xy 382.27 232.41)
+			(xy 381 227.33) (xy 381 232.41)
 		)
 		(stroke
 			(width 0)
@@ -7033,7 +7033,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 227.33) (xy 359.41 232.41)
+			(xy 358.14 227.33) (xy 358.14 232.41)
 		)
 		(stroke
 			(width 0)
@@ -7383,7 +7383,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 217.17) (xy 359.41 219.71)
+			(xy 358.14 217.17) (xy 358.14 219.71)
 		)
 		(stroke
 			(width 0)
@@ -7613,7 +7613,7 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 217.17) (xy 382.27 219.71)
+			(xy 381 217.17) (xy 381 219.71)
 		)
 		(stroke
 			(width 0)
@@ -7772,7 +7772,7 @@
 		(uuid "09e2d8be-c43c-4ccf-8a68-3606a3ace856")
 	)
 	(label "SYS"
-		(at 359.41 217.17 0)
+		(at 358.14 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7842,7 +7842,7 @@
 		(uuid "23704b6c-69f3-4d05-b56f-0381280ef172")
 	)
 	(label "D16C"
-		(at 382.27 232.41 0)
+		(at 381 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7872,7 +7872,7 @@
 		(uuid "26cd36c2-e509-492f-b759-8c0c3f8bba71")
 	)
 	(label "D15C"
-		(at 370.84 232.41 0)
+		(at 369.57 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7922,7 +7922,7 @@
 		(uuid "2e5707bf-d5db-468b-a3f5-0ea9a162bca5")
 	)
 	(label "D14C"
-		(at 359.41 232.41 0)
+		(at 358.14 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8082,7 +8082,7 @@
 		(uuid "54536397-8d54-4527-a327-adf2ff9396f5")
 	)
 	(label "SYS"
-		(at 382.27 217.17 0)
+		(at 381 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8482,7 +8482,7 @@
 		(uuid "d79857dc-ad43-454a-bae5-ce52dc75dbb5")
 	)
 	(label "SYS"
-		(at 370.84 217.17 0)
+		(at 369.57 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8971,7 +8971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 299.72 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -9110,7 +9110,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 370.84 223.52 90)
+		(at 369.57 223.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9121,7 +9121,7 @@
 		(fields_autoplaced yes)
 		(uuid "14db9f76-a187-4954-bee1-3a74f14fd9b4")
 		(property "Reference" "D15"
-			(at 364.49 225.1075 0)
+			(at 363.22 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9131,7 +9131,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 367.03 225.1075 0)
+			(at 365.76 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9140,8 +9140,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 370.84 223.52 0)
+		(property "Footprint" "g:WL-TMRC_3MM"
+			(at 369.57 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9152,7 +9152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 223.52 0)
+			(at 369.57 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9163,7 +9163,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 370.84 223.52 0)
+			(at 369.57 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9174,7 +9174,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 370.84 223.52 0)
+			(at 369.57 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9370,7 +9370,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 382.27 223.52 90)
+		(at 381 223.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9381,7 +9381,7 @@
 		(fields_autoplaced yes)
 		(uuid "18b41001-90d9-4965-97e5-f819e9336925")
 		(property "Reference" "D16"
-			(at 375.92 225.1075 0)
+			(at 374.65 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9391,7 +9391,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 378.46 225.1075 0)
+			(at 377.19 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9400,8 +9400,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 382.27 223.52 0)
+		(property "Footprint" "y5:WL-TMRC_5MM"
+			(at 381 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,7 +9412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 223.52 0)
+			(at 381 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9423,7 +9423,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 382.27 223.52 0)
+			(at 381 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9434,7 +9434,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 382.27 223.52 0)
+			(at 381 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10296,7 +10296,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 359.41 223.52 90)
+		(at 358.14 223.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10307,7 +10307,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ddc1904-0de3-4b0e-92d1-e2ca326165fe")
 		(property "Reference" "D14"
-			(at 353.06 225.1075 0)
+			(at 351.79 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10317,7 +10317,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 355.6 225.1075 0)
+			(at 354.33 225.1075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10326,8 +10326,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 359.41 223.52 0)
+		(property "Footprint" "g:WL-TMRC_3MM"
+			(at 358.14 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10338,7 +10338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 223.52 0)
+			(at 358.14 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10349,7 +10349,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 359.41 223.52 0)
+			(at 358.14 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10360,7 +10360,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 359.41 223.52 0)
+			(at 358.14 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10577,7 +10577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 312.42 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -10750,7 +10750,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical_SMD_Pin1Left"
 			(at 185.42 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12845,7 +12845,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 346.71 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -14317,7 +14317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 323.85 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -15123,7 +15123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 288.29 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -15944,7 +15944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "g:WL-TMRC_3MM"
 			(at 335.28 223.52 0)
 			(hide yes)
 			(show_name no)
